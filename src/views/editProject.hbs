@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Project - {{project.nama_project}}</title>
+  <link rel="stylesheet" href="/asset/css/style.css"> <!-- opsional -->
+</head>
+<body>
+  <h1>Edit Project</h1>
+
+  <form action="/project/{{project.id}}/edit" method="POST">
+    <label for="nama_project">Nama Project:</label><br>
+    <input type="text" id="nama_project" name="nama_project" value="{{project.nama_project}}" required><br><br>
+
+    <label for="description">Deskripsi:</label><br>
+    <textarea id="description" name="description" rows="5" cols="40">{{project.description}}</textarea><br><br>
+
+    <label for="technologies">Teknologi (pisahkan dengan koma):</label><br>
+    <input type="text" id="technologies" name="technologies" value="{{project.technologies}}"><br><br>
+
+    <label for="live_demo">Link Live Demo:</label><br>
+    <input type="text" id="live_demo" name="live_demo" value="{{project.live_demo}}"><br><br>
+
+    <button type="submit">Simpan Perubahan</button>
+  </form>
+
+  <br>
+  <a href="/project">← Kembali ke daftar project</a>
+</body>
+</html>
